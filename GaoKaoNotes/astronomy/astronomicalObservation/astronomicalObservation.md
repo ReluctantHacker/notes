@@ -385,7 +385,20 @@ Therefore,
 &=\boxed{\frac{2GMR}{r^3}}
 \end{aligned}
 ```
-So the tidal acceleration is proportional to (1/r^3)
+So the tidal acceleration is proportional to (1/r^3).
+
+The tidal acceleration produces deformation of Earth. Assuming a linear response, the deformation is proportional to the tidal effect, and therefore approximately proportional to (1/r^3).
+
+Because Earth is not perfectly rigid, the tidal deformation can lag behind the direction of the Sun. The Sun's gravitational field then acts on this displaced deformation, producing a torque that gradually changes Earth's rotation.
+
+The torque is approximately proportional to
+``` math
+\boxed{\frac{1}{r^6}}
+```
+
+Thus, tidal locking depends very strongly on distance.
+
+Although the Sun is enormously massive, it is extremely far from Earth. Its tidal torque on Earth is relatively weak, and the synchronization process takes an extremely long time. Earth has not become tidally locked to the Sun, and it will not happen within the Sun's remaining lifetime.
 
 ### Solar and lunar eclipses
 There are some interesting things about eclipses
