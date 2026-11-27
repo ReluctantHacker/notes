@@ -344,6 +344,49 @@ This is not a special case of the Moon, Sun and Earth. Any body deformed by a ne
 
 In practice the lock is not perfectly rigid, because almost all orbits are ellipses. The Moon’s spin is steady, but its orbital speed is not: it moves faster near perigee and slower near apogee, so the Earth-facing side swings back and forth like a slowly nodding head. This wobble is called libration. The Moon’s axis is also slightly tilted relative to its orbit, which adds a north–south nodding. Together these swings reach roughly 8° east–west and 7° north–south, and over time they let us see about 59% of the lunar surface instead of exactly 50%. The more eccentric the orbit, the larger the swings, because the gap between the steady spin and the uneven orbital motion grows. Beyond a certain eccentricity, simple 1:1 locking stops being the stable end state. Tidal force grows steeply as the distance shrinks, so the braking is dominated by the closest approach to the Sun, and the spin settles to match the orbital angular speed near that point rather than the average one. Mercury, whose orbit is far more eccentric than the Moon’s (about 0.21 versus 0.055), ends up in a 3:2 spin–orbit resonance, rotating exactly three times for every two orbits.
 
+#### Earth and Sun Tidal Locking
+Earth also experiences tidal forces from the Sun, so in principle, the Sun could gradually slow Earth's rotation until Earth becomes tidally locked, with the same side permanently facing the Sun. 
+
+However, this takes long time. The gravitational acceleration produced by the Sun at a distance r is
+``` math
+g(r)=\frac{GM}{r^2}
+```
+
+Consider Earth with radius R, and let the distance from the Sun to Earth's center be r. The near side of Earth is at distance r-R, while the far side is at distance r+R.
+
+Their gravitational accelerations are 
+``` math
+g_{\text{near}}=\frac{GM}{(r-R)^2}
+```
+
+``` math
+g_{\text{far}}=\frac{GM}{(r+R)^2}
+```
+
+To discuss tidal effect, we compare gravitational acceleration relative to Earth's center. For the near side:
+``` math
+\Delta g=
+\frac{GM}{(r-R)^2}-\frac{GM}{r^2}
+```
+
+Since Earth's radius R is much smaller than its distance r from the Sun. we can use the approximation.
+``` math
+\frac{1}{(r-R)^2}
+\approx
+\frac{1}{r^2}\left(1+\frac{2R}{r}\right)
+```
+
+Therefore, 
+``` math
+\begin{aligned}
+\Delta g
+&\approx \frac{GM}{r^2}
+\left(\frac{2R}{r}\right)\
+&=\boxed{\frac{2GMR}{r^3}}
+\end{aligned}
+```
+So the tidal acceleration is proportional to (1/r^3)
+
 ### Solar and lunar eclipses
 There are some interesting things about eclipses
 
@@ -479,10 +522,6 @@ With all those idea, we can explain **Saros Cycle** which we just mentioned abou
 ## Atmospheric Pollution
 
 ### Atmospheric pollution
-
-
-
-
 
 
 # other stuff random notes:
