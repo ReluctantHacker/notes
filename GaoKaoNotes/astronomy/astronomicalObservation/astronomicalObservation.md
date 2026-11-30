@@ -2,7 +2,7 @@
 ## Celestial Sphere
 ### Celestial sphere
 #### Celestial Poles
-We have **North Celestial Pole** and **South Celestial Pole**. The definition of poles is the points of earth's rotational axis points to at celestial sphere. If Earth's rotation axis were perfectly fixed relative to the distant stars, then we have fixed celestial poles, of course. However, our Earth's rotation axis slowly precesses, which means its direction in space slowly changes(actually circular around a point). The precession angles is around 23.5 degree which is exactly the angle between earth equator and celestial equator. This is not a coincident, this is phyiscs, we'll talk about this latter. Anyway, this also means the poles point aren't fixed, they are changed, although very slow, take about 26000 years per round.
+We have **North Celestial Pole** and **South Celestial Pole**. The poles are defined as the points where Earth's rotational axis points toward the celestial sphere. If Earth's rotational axis were fixed relative to the distant stars, then the celestial poles would also be fixed, of course. However, Earth's rotational axis slowly precesses, which means its direction in space gradually changes, actually tracing a circle around the ecliptic poles. The angular radius of this circle is around 23.5 degree, which corresponds to the angle between Earth's equatorial plane and its orbital plane(the ecliptic). This is not coincidence; it is physics. We'll talk about this later. Anyway, this also means the celestial poles aren't fixed, although they change very slowly, taking about 26,000 years to complete one cycle.
 
                  ★
             .         .
@@ -21,37 +21,42 @@ We have **North Celestial Pole** and **South Celestial Pole**. The definition of
 
 
 #### Precession, Angular momentum and Torque
-In ancient era, people had already found "Precession of the Equinoxes", althought they don't know why it does. The word "precession" is from "precede" which means something happens before we predicted it should do. And the word "equinox" is also from latin which is "equi+nox" means equal night means the time range of day and night are the roughly same(In chinese, it is just "春(秋)分"). 
+In ancient times, people had already discovered the **Precession of the Equinoxes**, although they didn't know why it occurred. The word "precession" comes from the Latin "precede", meaning "Something happened earlier than expected." The word "equinox" also comes from Latin, combing "equi(equal)" and "nox(night)", referring to the time of year when day and night are roughly equal in length(in Chinese, it is simply called 春/秋分).
 
-In 1687, Newton used his math and physics mechanics to explain the reason of this "precession" by using earth's self-spinning axis changes because of angular momentum and toque. From then on, people call the motion like that "precession".
+In 1687, Newton used his mathematical and physical theories of mechanics to explain the cause of this precession, showing how Earth's rotational axis changes direction due to angular momentum and torque. From then on, this kind of motion was understood as "precession".
 
-The detail of how precession works is about angular momentum and torque which is highly used in **rigid body**. The reason is that rigid body has constrains for every points of mass in the body, so it's okay to treat it as a single thing(just as like you see a single mass point, not see it as many distributed mass points). It follows two basic physics laws(actually only one, but we say two here for convenient) momentum law and angular momentum law. For example, if the spinning axis of a spinning toy which has fixed rotation pivot point and rigid body properties, has an angle between z-axis, intuitively, we think it should fall down by gravity. However, the truth is that because the gravity does a torque which direction is always horizontal to ground and also perpendicular to angular momentum of the toy, you'll find that it only changes angular momentum by horizontal direction which makes the toy never fall down and keep circulate by z-axis. 
+The details of how precession works involve angular momentum and torque, concepts that are widely used in **rigid-body** mechanics. The reason is that a rigid body has constraints that keep relative positions of all its mass points fixed, so we can treat it as a single object rather than considering every mass point individually. Its motion follows two fundamental physical laws(actually, only one, but we separate them into two for convenience): the law of momentum and law of angular momentum.
 
-The key idea is that the definition of torque is $dL/dt$ which is changing angular momentum per time. To comprehend this idea, you need to consider why angular velocity and angular acceleration can be treated as vectors. First of all, velocity and accerelation for linear motion can be treated as vectors, you can easily understand this by thinking they can be discomposed by x and y components.  For example, a velocity (1, 1), you can discompose it as (1, 0)+(0, 1) which means the moving effect of (1, 1) can be seen as moving in x direction at speed of 1 plus moving in y direction at speed of 1.
+For example, consider a spinning toy with a fixed pivot and rigid-body properties. If its spinning axis is tilted relative to the z-axis, intuitively, we might expect it to fall over due to gravity. However, the actual behavior is different. Gravity produces a torque whose direction is horizontal and perpendicular to the toy's angular momentum. As a result, the torque changes the direction of the angular momentum horizontally, causing the toy to precess around the z-axis rather than simply falling over.
 
-Can angular velocity and accerelation does that? In the case of angular, You can take the similar example, an angular velocity rotate around (1, 1) which is with magnitude and direction, you can discompose it as (1, 0)+(0, 1) which means the rotation effect can be seen as rotation disk (1, 1) discompose as rotation disk (1, 0) plus roation disk (0, 1). The idea of Projection of (1, 1) rotation disk to x-axis and y-axis. If angular speed hold vector properties this way, then angular acceleration does the same. 
+The key idea is that torque is defined as $\dfrac{dL}{dt}$, which describes how angular momentum changes over time. To fully understand this, we need to consider why angular velocity and angular acceleration can be treated as vectors. First, for linear motion, velocity and acceleration can be treated as vectors. This is easy to understand by considering how they can be decomposed into x- and y- components. For example, a velocity vector (1, 1) can be decomposed into (1, 0) + (0, 1). This means that the motion represented by (1, 1) can be understood as moving in the x-direction at a speed of 1 while simultaneously moving in the y-direction at a speed of 1.
 
-Use this idea to deal with precession, you can get deeply what happens about spinning toy's precession. For example, suppose we have a particle circulate (0, 0, 0) with angular momentum (1, 0, 0), and suddenly, if we have an angular acceraltion or a torque $\tau$ (0, 0, a) on it instantly, which is perpendicular to (1, 0, 0), then the magnittude of particle circulation would tend to be constant but change the direction. If $\tau$ is always perpendicular to the particlar circulation, then you would see it the circulation itself rotates y axis.
+Can Angualar velocity and angular acceleration be understood in the same way? For angular motion, we can use a similar example. Suppose an angular velocity vector points in the direction (1, 1), with a certain magnitude. We can decompose it into (1, 0) + (0, 1), meaning that the rotational effect can be understood as the combination of two rotations: one around the x-axis and one around the y-axis. In other words, we can project the rotation vector onto the x- and y-axes and consider the corresponding components. If angular velocity had this vector property, then angular acceleration does as well.
 
-Let's take another example, a particle X doing same circular motion with same angular momentum (1, 0, 0) but it's located at (1, 0, 0). In this case, one important thing comes. Just as velocity need reference frames, angular velocity also needs one reference frame. You can choose any point as origin of rotation as you want. However, if you have torque $\tau$ (0, a, 0) which is rotates according to (0, 0, 0), then the origin reference point of particle X should be using (0, 0, 0) for convenient. This is actually the idea of rigid body which has constraints to restrict the rotation pivot point fixed. Anyway, in this situation, you would see that X circulation would....
+Using this idea to understand prcession, we can gain a deeper insight into what happens to a spinning toy. For example, suppose a particle rotates around the origin (0, 0, 0) with angular momentum (1, 0, 0). Suddenly, a torque $\tau$=(0, 0 a) is applied, perpendicular to its angular momentum. In this case, the magnitude of its angular momentum tends to remain constant, while its direction changes. If the torque is always perpendicular to its angular momentum, we would observe the angular momentum vector itself rotating around the y-axis.
+
+Let's consider another example. Suppose particle X undergoes the same circular motion and has the same angular momentum (1, 0, 0), but it is located at (1, 0, ). In this case, something important comes into play. Just as linear velocity needs a reference frame, angular velocity also depends on the reference point from which we describe the rotation. We can choose any point as the orgin for describing rotational motion. However, if we apply a torque $\tau$=(0, a, 0) whose direction is defined relative to the origin (0, 0, 0), then it is more convenient to use (0, 0, 0) as the reference point when describing the rotation of particle of X. This is relative to the concept of a rigid body, in which constrains allow us to describe its rotation relative to a fixed pivot point. Anyway, in this situation, we would observe that X's circular motion would...
+
 
 ### Constellations
-Stars appear to form a recognizable pattern, for examle like this below:
+Stars appear to form recognizable patterns, for example like this below:
 ★             ★
       ★
    ★       ★
          ★
 
-Of course, This is not necessarily how they are arranged in physical space, but just the directly projectional view from the observers at origin of celestial origin which is earth as us, the human beings are the observer in this sense. But since stars are so far way, it's almost static on the celestial sphere. It's very valuable to recognized the pattern of the shapes stars form as direction notation. Of course, we can just use coordinate(which we are gonna talk about soon later) like (x, y, z) as direction vector of celestial sphere. However, it's like when you live in a country, you can use (x, y) as your direction notation, but you can also recognized the buildings, roads, rivers, mountains and cities to help you recognized the country better.
+Of course, this is not necessarily how they are arranged in physical space. It is just their projected view as seen by an observer at the center of the celestial sphere -- which, in this case, is Earth, and we humans are the observers.
 
-The ecliptic is the Sun’s apparent path across the sky, while the famous **zodiac** is the band of constellations along that path; they are related but not the same.
+But since the stars are so far away, they appear almost static on the celestial sphere. It is very valuable to recognize the patterns they form, as a way of noting direction. Of course, we could just use coordinates -- which we will talk about soon -- like (x, y, z) as direction vectors on the celestial sphere. However, it is like living in a country: you can use (x, y) coordinates to find your way, but you can also recognize buildings, roads, rivers, mountains, and cities to help you recognize the country better.
 
-Here's a perfect [website](https://stellarium-web.org/p/observations) that you can simulate the celestial on the sky, and help you remember the patterns of the stars.
+The ecliptic is the Sun's apparent path across the sky, while the famous **zodiac** is the band of constellations along that path. They are related but not the same thing.
 
-For the beginners, it's useful to find out the **Big bear(in chinese astronomical system, literally just 北斗七星)** constellation, and use it to find the north star. Knowing this rough coordinate in the head, you can find the other constellations on the sky.
+Here's a great [website](https://stellarium-web.org/p/observations) where you can simulate the sky and help yourself remember the patterns of the stars.
+
+For beginners, it's useful to find the constellation **Ursa Major**(大熊座). The **Big Dipper**(北斗七星) which is a seven-star asterism in the Ursa Major, widely used for navigation because its pointer stars Dubhe and Merak lead to Polaris, the North Star. Once you have this rough coordinate in your head, you can find the other constellations in the sky.
 
 > [NOTE!]
-> One thing should be noticed here. In the earth, you can only see half of the sky in celestial sphere if your position is fixed at a moment. The reason is that the rest half view of the sphere is blocked by earth! You can think that earth is a huge horizontal ground extending to infinity(of course it's not, but for observers, earth is huge enough), So you can only see the view one side of the ground. Doesn't matter about the position you are, you can only see half, but of course, this half would be different accoding to your position. For example, if you see "W" shape in the sky at north earth, you would see same thing as "M" at south earth. But of course, I mean if they both can see the same constellation. If two positions are exactly opposite on Earth, they see mutually exclusive halves of the celestial sphere. Another thing should be noticed is that, althought I say we see half of the celestial sphere, but it means "at a moment". However, when you talk about how much you can see "through a specific of time range", the thing becomes not that simple because earth is self-rotating. Well roughly, if you are at equator, at a moment, indeed, you can only see half of the sphere, but because of self-rotating, it gradually change that half sphere you see. In Theorically ideal situation, you can see all the sphere through the whole night. However, if you are at poles(north or south), you can only see the constant half sphere no matter how earth self-rotates. In fact, back in ancient Greek, Aristotle in his article "On the Heavens", says "stars are seen in Egypt and around Cyprus that are not seen in northern regions". And he used this ideas to confirm the idea of spherical Earth.
+> One thing to note here is that, from Earth, you can only see half of the celestial sphere at any given moment if your position is fixed. The reason is that the other half is blocked by Earth itself. You can think of Earth as a huge horizontal ground extending to infinity. More specifically, you can model Earth locally as an infinite horizontal plane. This is a valid approximation because the observer is negligibly small compared to Earth's radius, so the local horizon plane blocks exactly half of the celestial sphere. No matter where you are, you can only see half -- but of course, which half you see depends on your position. For example, if you see a "W" shape in the sky in the Northern Hemisphere, you would see the same thing as an "M" in Southern Hemisphere -- that is, if both observers can see the same constellation. If two positions are exactly opposite each other on Earth, they see mutually exclusive halves of the celestial sphere. Another thing to note is that when I say we see half of the celestial sphere, I mean "at a moment." However, when you talk about how much you can see "over a period of time", things become less simple, because Earth rotates on its axis. Roughly speaking, if you are at the equator, at any one moment you can indeed only see half of the sphere. But because of Earth's rotation, the half you see gradually changes. In a theoretically ideal situation, you could see the entire sphere over the course of whole night. However, if you are at the poles -- north or south -- you will onlly ever see the same half of the sphere, no matter how Earth rotates. In fact, back in ancient Greece, Aristotle wrote his work "On the Heavens" that "there are stars seen in Egypt and around Cyprus which are not seen in the northerly regions." He used this observation to support the idea of a spherical Earth.
 
 ### Coordinate systems
 For observing objects from a fixed location, telescope pointing and star catalogues. There are two common coordinate systems. 
@@ -61,10 +66,10 @@ This includes main two parameters:
 - **Azimuth A**: Azimuth tells you which direction along the horizon the object is located. The standard astronomical convention is N=$0$, E=$dfrac{\pi}{2}$, S=$\pi$, W=$\dfrac{3\pi}{2}$
 
 > [NOTE!]
-> Horizontal coordinates are observer-dependent! This means, suppose you and I stand at different locations on Earth. We will generally measure different altitude and azimuth. Even if you stay in exactly the same location, the coordinates change as Earth rotates. That's why ground station use this system, because the location is fixed. Another thing you should noticed is that, Earth rotates! In the observer point of view, the printed Az/El is just the instantaneous direction from your location to the satellite, in your local sky. So from the user’s point of view, you don’t need to mentally add Earth’s rotation. You just follow the Az/El numbers. However, to produce those Az/El values, the software must transform the satellite’s position from an inertial/orbital frame into your Earth-fixed local horizon frame. That transformation includes Earth’s rotation. If Earth didn’t rotate, the same satellite orbit would produce different Az/El values over time.
+> Horizontal coordinates are observer-dependent. This means that if you and I stand at different locations on Earth, we will generally measure different altitudes and azimuths for the same object. Even if the observer remains at exactly same location, the coordinates will change as Earth rotates. This is why ground stations use this system: their location is fixed. Another point to note is that, from the observer's point of view, the displayed Az/El is simply the instantaneous direction from the observer's location to the satellite, in the local sky. The user does not need to mentally account for Earth's rotation; it is sufficient to follow the Az/El values. However, to produce those Az/El values, the software must transform the satellite's position from an inertial/orbital frame into the observer's Earth-fixed local horizon frame. That transformation includes Earth's rotation. If Earth did not rotate, the same satellite orbit would produce a different sequence of Az/El values over time.
 
 #### Equatorial Coordinate System
-This one is more important. It is NOT a observer-dependent system, but an ABSOLUTE system which means it tries to make celestrial sphere as static reference frame. Instead of using your location horizon, we use the celestial equator. It is essentially Earth's latitude/longitude system projected onto the celestial sphere. This system is still the standard and very widely used in modern astronomy.
+This one is more important. It is NOT an observer-dependent system, but an ABSOLUTE system, in the sense that it attempts to use celestrial sphere itself as a static reference frame. Instead of using the observer's location horizon, it uses the celestial equator. It is essentially Earth's latitude/longitude system projected onto the celestial sphere. This system is still the standard and very widely used in modern astronomy.
 
 There are two parameters:
 - Declination(Dec, δ): is defined using the same geometric idea as latitude, but on the celestial sphere. Aka, the latitude of celestial sphere. Latitude is specially for earth, and declination is for celestial sphere, but conceptually, they are the same model for different objects. 
@@ -73,7 +78,7 @@ For north, δ>0. For south, δ<0.
 
 For the earth, people often say something like "latitude is 30 degree south.". But the mathematical sign convention is the same actually(just not that much used for normal people): "ϕ=−30 degree" means "30 degree S".
 
-- Right Ascension(RA): again, conceptually, just longitude of celestial sphere. But there's one important difference. Earth longitude starts from Greewich meridian as 0 degree and to east 180 degree or to west 180 degree(total 360 degree). RA starts from **Vernal Equinox** and is normally expressed in hours, mininutes, seconds, which means total is: 24h = 360 degree. Example:
+- Right Ascension(RA): again, conceptually, just longitude of celestial sphere. But there's one important difference. Earth longitude starts from Greewich meridian as 0 degree and to east 180 degree or to west 180 degree(total 360 degree). RA starts from **Vernal Equinox** and is normally expressed in hours, minutes, and seconds, which means total is: 24h = 360 degree. Example:
 ``` math
 \alpha = 5^h 35^m 17.3^s
 ```
@@ -99,16 +104,18 @@ $1'$ here is called one **Arcminute** and $1''$ is called one **Arcsecond**. The
 > [NOTE!]
 > From a astrophysicist: "As a professional astrophysicist - we use a WACKY set of units, not just arcseconds are weird. Magnitude, for example, (the way we measure "brightness") is a complete mess, the smaller the number, the brighter the object, and it is historically calibrated in relation to a specific star (usually Vega). But there you also get a hint of why our units are so weird - they all stem from conventions shaped by the techniques and instruments used over centuries. Arcseconds go back to the earliest astronomers of ancient cultures, and traditions like that have a strong hold on astronomy. When you have a field as old as astronomy, trying to enforce "better" units gets very tricky, because your entire catalogue of references and records would have to be translated into the new units, and that ALWAYS leads to transcription errors. It's already a horrid mess that we have multiple different systems to record the location of objects in the sky (we have Right Ascension and Declination, but those can be given in radians, arcseconds, minutes, etc etc, all kinds of units, even with different reference points...). In the end, it's just easier to stick with the old system, and maybe translate it to better units when you have to do specific calculations." From another one: "As another professional astrophysicist, I at least do what I can to nudge things in the right direction by giving coordinates in decimal degrees instead of the old standard with degree-arcmin-arcsec on one coordinate axis and hours-minutes-seconds on the other axis." The argument is that the unit is weird because of historical reasons.
 
-Vernal equinox(春(秋)分) is the point where the celestial equator crosses the ecliptic. But of course, if talk about the cross point, there are actually two intersection points. Well, Ecliptic actually also is the path of the sun in celestial sphere caused by earth's orbital motion.
+The Vernal Equinox(春分) is the point where the celestial equator crosses the ecliptic. However, if we speak of intersection points, there are in fact two. The ecliptic is itself the Sun's apparent path on the celestial sphere, caused by Earth's orbital motion.
 * Vernal Equinox — the point where the Sun crosses the celestial equator from south to north. which is the 0h point.
 * Autumnal Equinox — the point where the Sun crosses the celestial equator from north to south. which is the 12h point.
 
-But because earth precession, vernal equinox is not fixed, that means the 0 reference of RA is not fixed. Since the Vernal Equinox itself moves because Earth's equatorial plane precesses, we can choose one particular moment, take the Vernal Equinox's direction at that moment, and use that direction as a permanent reference direction. Traditionally, like Ptolemy and other ancient astronomists, they did use this idea, not in modern formal system, though.
+However, due to Earth's precession, the Vernal Equinox is not fixed. This means that the zero reference of RA is not fixed. Since the Vernal Equinox itself moves because Earth's equatorial plane precesses, we can choose one particular moment, take the direction of Vernal Equinox at that moment, and use that direction as a permanent reference direction.
+
+But because earth precession, vernal equinox is not fixed, that means the 0 reference of RA is not fixed. Since the Vernal Equinox itself moves because Earth's equatorial plane precesses, we can choose one particular moment, take the Vernal Equinox's direction at that moment, and use that direction as a permanent reference direction. Traditionally, Ptolemy and other ancient astronomists, they did use this idea, not in modern formal system, though.
 
 The modern system now use **J2000.0**
 
 #### ICRS
-J2000 is a constant system already, but it's hard to repeat it. The situation is kinda like definition a second. So in 1998, people create ICRS coordinate system. It roughly succeed the system structure of equatorial coordiante system, still using RA and Dec as variables, and point to J2000.0, In order to be compitable to old system. Only the reference is not vernal equinox anymore. They did their best to chose the farest stars(mainly Quasars for their extreme energy emission) but still be capable to be observed easily as new reference points. And use some math point to old vernal equinox by those points.
+J2000 is a constant system already, but it's hard to repeat it. The situation is kinda like definition a second. So in 1998, people create ICRS coordinate system. It roughly succeed the system structure of equatorial coordiante system, still using RA and Dec as variables, and aligned to J2000.0 in order to remain compatible with the older system. The only difference is that the reference is no longer the Vernal Equinox. Instead, They did their best to chose the farest stars(mainly Quasars for their extreme energy emission) but still be capable to be observed easily as new reference points. The system is then mathenmatically tied to the old Vernal Equinox direction through these objects.
 
 > [NOTE!]
 > Although, we often use two variables Dec and RA to tell the object on celestial sphere. But we often take that object infinitely distant. In short, we only care about "direction" of that object. However, sometimes we need to deal with the real distant, the third variable **Parallax** can be added without problem.
@@ -116,6 +123,7 @@ J2000 is a constant system already, but it's hard to repeat it. The situation is
 ### Angular distance / angular measurement
 ### Arcsecond
 ### Astronomical Unit (AU)
+- define by International Astronomical Union in 2012 as the mean Earth-Sun distance which is about 149,597,870,700m.
 ### Parsec (pc)
 
 
@@ -123,15 +131,15 @@ J2000 is a constant system already, but it's hard to repeat it. The situation is
 
 ### Sidereal day(恆星日)
 > [NOTE!]
-> There's very convenient coincident you can keep in mind. Earth's self-rotation and it's revolution around the sun both coincidentally fit **right-hand rule**.
+> There's a very convenient coincidence to keep in mind. Both Earth's rotation about its own axis and it's revolution around the sun follow the **right-hand rule**.
 
-There's one very important thing in this chapter you need to notice. You need to separate "date" and "time". For example, in UTC, we may have something like "2010-04-05T00:07:10Z". The symbol T is a separator between date "2010-04-05" and time "00:07:10Z". Why do they do that? Because time has precisely definition: 1h = 60m, 1m = 60s. However, 1 day is not necessarily to be 24 hours! 1 month is not necessarily 30 days. 1 year is not necessarily 365 days.
+There's one very important thing in this chapter to note: "date" and "time" must be separated. For example, in UTC, we may have a timestamp such as "2010-04-05T00:07:10Z". The symbol T is a separator between the date "2010-04-05" and the time "00:07:10Z". Why is this done? Because time has a precise definition: 1h = 60m, 1m = 60s. However, 1 day is not necessarily to be 24 hours! 1 month is not necessarily 30 days. 1 year is not necessarily 365 days.
 
-**Sidereal day** is the time earth self-rotates spend relative to the distant stars(abstract absolute universe coordinate system), which is 23h 56m 4.0905s in atomic second(SI second). 
+**Sidereal day** is the time Earth takes to complete one rotation about its own axis relative to the distant stars -- that is, relative to an effectively absolute reference frame in the universe. It is about 23h56m4s in atomic second(SI seconds)
 
-It's not perfectly 24 hours, the reason we would explain in next chapter solar day.
+It's not perfectly 24 hours, the reason will be explained in next chapter solar day.
 ### Solar day
-The reason a sedereal day is only 23h56m4s is that in ancient, we define a day like...
+The reason a sidereal day is only 23h56m4s is that in ancient time, we define a day like...
 
                   【 direction of distant star ───> 】
   [ Earth ] 1 ────(direction facing sun and distant star)─────────► [ Sun ]
@@ -148,46 +156,46 @@ The reason a sedereal day is only 23h56m4s is that in ancient, we define a day l
 Like the diagram above, a solar day is like above. More specifically, if you observe the sun on earth, a solar day is the time takes the sun pass through meridian twice. A meridan is a longitude of celestial sphere, that longitude is the highest at the sky which means it includes the zenith point(the z axis intersection point of celestial sphere of the observer). 
 
 ### A second
-In the earlier, people use a solar day to define a second which is 1/86400 mean solar day. The reason we use "mean solar day" is because the orbit of earth which revolutes around the sun is not perfect circle, so the orbit circulation **angular speed** is not constant(You should definitely go to review about planet motion to understand more here). It makes the solar day not constant. We have already discussed that a solar day got about 4 minutes longer than sidereal day. It is the effect of earth revolution. So that 4 minutes should be something like 4.01, 3.99, 4.02....for different solar day because the revolution motion is not a perfect circle. That's the reason we use time range of mean solar day for definition of a second.
+Historically, people used the solar day to define the second as 1/86400 of a mean solar day. The reason we use the "mean solar day" is that Earth's orbit around the Sun is not a perfect circle, so its orbital angular speed is not constant(you should review planetary motion to understand this point further). Consequently, the length of a solar day is not constant. We have already discussed that a solar day is about 4 minutes longer than a sidereal day. This is the effect of Earth's revolution. That extra time is not exactly 4 minutes; it varies, for example, 4.01 min, 3.99 min, 4.02 min, for different solar days, because the revolution is not a perfect circle. This is why we used the average -- the mean solar day -- to define the second. 
 
-However, even so, as we count the effect of revolution of earth, the spining(self-rotation) of earth is still unstable because of earthquake, tide and weather, etc. In 1960, people use the time range of 1900's tropical year as a year to define a second which is a **ephemeris second**. It's a constant because we choose the specific epoch! But pratically, the operation of getting the same time range of that second is hard to repeat. So in 1967, people use Cs-133 atomic transition(which can be easily reproduce) like 9,192,631,770 times as a second, the **SI second**, which had been highly match that ephemeris second. So **1 SI second = 1 ephemeris second**.
+However, even after accounting for the revolution of Earth, Earth's rotation itself is still unstable, due to earthquakes, tides, weather, and so on. In 1960, the second was defined using the duration of the tropical year of 1900 as a reference. This is the ephemeris second. It is a constant because we chose a specific epoch. But in practice, reproducing that same duration is difficult. Therefore, in 1967, the second was defined using the Cs-133 atmoic transition, which can be easily reproduced: 9,192,631,770 periods of this transition define one second. This is the **SI second**, which was chosen to closely match the ephemeris second. Thus **1 SI second = 1 ephemeris second**.
 
 ### A year
-We define 24 hours a day, But how do we define a year?
+We define 24 hours as a day, But how do we define a year?
 
 > [!NOTE]
-> One important thing you need to notice here, is that self-rotation motion of earth and revolution of earth around sun, they are independent motion, the ratio of them are not a perfectly 365 but roughly 365.25....
+> One important point to note here is that Earth's rotation about its own axis and its revolution around the Sun are independent motions. Their ratio is not exactly 365, but approximately 365.25
 
 Mostly, there are two ways to define a year:
 - tropical year: about 365.2422 days. Defined as the time earth spend to revolute from a equinox to the same equinox again.
 - sidereal year: about 365.2564 days. Defined as the time earth spend to revolute from a position to the same position again, relative to distant stars.
 
-Of course, these two years are NOT the same, because of precession of earth, equinox slowly changes which makes equinox "precede" to come. Earlier coming means it takes shorter time, it turns out precede about 20 minutes.
+Of course, these two years are NOT the same, because of Earth's precession. The Equinox slowly shifts, causing it to occur slightly earlier each time -- it "precedes" its previous position. Earlier arrival means a shorter interval, and it turns out to be earlier by about 20 minutes.
 
 ### Sidereal month
-This is the time that moon spend to revolute earth to the same position relative to distant stars. It's about 27.321661 mean solar days.
+This is the time that the Moon takes to complete one revolution around Earth and return to the same position relative to the distant stars. It is about 27.321661 mean solar days.
 
 ### Synodic month
-This is the time range that moon spend to turn back to the same phase. It's about 29.5 mean solar days. The reason why this is longer than sidereal one is because earth is revoluting around the sun. After moon revoluting around earth one time, Earth is not at the same position compare to sun anymore, moon need to spin a little more to face the sun and get the same phase again.
+This is the time the moon takes to return to the same phase. It is about 29.5 mean solar days. The reason it is longer than the sideral month is that Earth is also revolving around the Sun. After the Moon completes one revolution around Earth, Earthi s no longer at the same position relative to the Sun. The Moon must therefore revolve a little further to face the Sun again and return to the same phase.
 
-One thing is interesting and anti-intuitive is that you don't always see the moon at night, because when the moon move to the location between earth and sun, the moon is on the side of the sun, so at the night, you can't see it. In every month, there are few days you can't see the moon. (新月之時)
+One interesting and counter-intuitive point is that you do not always see the Moon at night. When the Moon moves to the position between Earth and the Sun, it is on the daytime side, so at night you cannot see it. In every month, there are few days when you cannot see the Moon.(新月)
 
-There's one more idea called **Lunar day**, which means "sun rise to sun rise inverval observed on moon", the duration is exactly the same as Synodic month. Roughly, they are the same because the spin and revolution periof of moon are the same! This is not a coincident but some serious gravity effect.
+There is one more concept called the lunar day, which means the interval from sunrise to sunrise as observed on the Moon. Its duration is exactly the same as synodic month. Roughly speaking, this is because the Moon's rotation period and revolution period are the same. This is not a coincidence, but the result of a serious gravitational effect which is the famous **Tidal Lock** which we are gonna discuss this later.
 
 > [!NOTE]
-> The synodic month is not a constant! The reason is that moon revolutes around earth, earth also revolutes around sun. So after moon has already revolutes a cycle, it needs to revolute some more to chase the sun to get the same phase(pretty much like the situation of solar day, but not solar year, earth revolution doesn't need to chase anything, don't get mis). If moon's revolution orbit is perfect circle, then a month would be a constant. However, it's not perfect circle, so the angular speed is not constant! The angle the moon revolute additionally to chase the sun is about 29 degree. If you use the fastest angular speed and slowest angular speed of moon to calculate how many times it takes to go that 29 degree, they're about 1.97 days and 2.46 days. The difference is about 0.49 days.
+> The synodic month is not a constant! The reason is that the Moon revolves around Earth, and Earth also revolves around the Sun. So after the Moon has already completed one cycle, it needs to revolve a little further to "chase" the Sun and return to the same phase. This is very similar to the case of the solar day.(But do not confuse it with the solar year -- Earth's revolution does not need to chase anything.) If the Moon's orbit were a perfect circle, then a month would be constant. However, it is not a perfect circle, so its angular speed is not constant. The additional angle the Moon must revolve to chase the Sun is about 29 degree. If you use the Moon's fastest and slowest angular speeds to calculate how long it takes to cover that 29 degree, the results are about 1.97 days and 2.46 days. The difference is about 0.49 days.
 
 For observation, a synodic month are 29.27 days~29.83 days(0.56 days difference). Roughly match the calculation 0.49 days.
 
 ### Standard time
 ### Calendar
 #### (pure)solar calendar
-Totally based on concept of solar year and solar day. One year(tropical year) has about 365.2422 days which we have mentioned before. One of the calendars called **Gregorian calendar** which is also the broadly used today. It's not directly set 365.2422/12 a month but use the idea of leap(閏)  year which that year would have 366 days(one more day that year). Added that day into Feb month. Every four years a leap, not leap at the hundred, but leap again at four hundreds. The average days a year would be:
+Entirely based on the concept of the solar year and the solar day. One year(tropical year) has about 365.2422 days as we mentioned before. One calendar based on this is the **Gregorian calendar**, which is also the most widely used calendar today. It does not directly set a month to 365.2422/12 days, but instead uses the idea of a leap year(閏年), which has 366 days(one extra day in that year). That extra day is added to February. The rule is: leap every 4 years, except not on century years, but leap again on years divisible by 400. The average number of days per year is then:
 ``` math
 365+\dfrac{1}{4}+\dfrac{1}{100}+\dfrac{1}{400} = 365.2425 days
 ```
 
-Which is very close to tropical year 365.2422 days. The error is small enough to pratical usage.
+This is very close to tropical year of 365.2422 days. The error is small enough for pratical use.
 
 Other famous ancient civilization that used solar calendar: 
 - Ancient Egyptian civil calendar: 12 months x 30 days + 5 days. Total 365 days without leap, slowly getting offset.
@@ -197,8 +205,7 @@ Other famous ancient civilization that used solar calendar:
 - Maya Haab calendar: 18 months x 20 days + 5 days. Totaly 365 days without leap, slowly getting offset.
 
 #### (pure)lunar calendar
-Totally based on concept of synodic month, 12 months a year(very roughly match tropical year), so you would have about 354 days a year. It makes this calendar offset 11 days every year. About 33 years, it would offset a year! This makes the calendar not possible to determine and doesn't care about seasons and weather, etc. Since this, pure lunar calendar is seldom for usage for most civilizations on earth.
-
+Entirely based on the concept of the synodic month, it has 12 months per year(very roughly matches the tropical year), so you would have about 354 days a year. This causes calendar to drift 11 days every year. About 33 years, it will have drifted by a whole year! This makes the calendar impossible to track(and actually doesn't care) about seasons and weather, etc. Since this, a pure lunar calendar is rarely used by most civilizations on earth.
 
 The famous ones:
 - Islamic/Hijri Calendar(broadly used by muslim even nowaday): This calendar doesn't care about seasons and weather, only cares about moon phase.
