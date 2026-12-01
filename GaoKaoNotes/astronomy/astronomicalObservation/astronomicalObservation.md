@@ -205,13 +205,13 @@ Other famous ancient civilization that used solar calendar:
 - Maya Haab calendar: 18 months x 20 days + 5 days. Totaly 365 days without leap, slowly getting offset.
 
 #### (pure)lunar calendar
-Entirely based on the concept of the synodic month, it has 12 months per year(very roughly matches the tropical year), so you would have about 354 days a year. This causes calendar to drift 11 days every year. About 33 years, it will have drifted by a whole year! This makes the calendar impossible to track(and actually doesn't care) about seasons and weather, etc. Since this, a pure lunar calendar is rarely used by most civilizations on earth.
+Entirely based on the concept of the synodic month, it has 12 months per year(very roughly matches the tropical year), so you would have about 354 days a year. This causes the calendar to drift by about 11 days every year. After 33 years, it will have drifted by a whole year! This makes the calendar impossible to track(and actually doesn't care) about seasons and weather, etc. Since this reason, a pure lunar calendar is rarely used by most civilizations on earth.
 
 The famous ones:
 - Islamic/Hijri Calendar(broadly used by muslim even nowaday): This calendar doesn't care about seasons and weather, only cares about moon phase.
 
 #### Lunisolar calendar
-Basically, this is trying to define a month by moon phase and define year by solar tropical concept. The reason is that in pure solar calendar, moon phase would be getting offset. The rules are very simple, it also use the leap year. For the year that is not leap year, then totally follows rule of pure lunar calendar(roughly 354 days a year). For the leap year, add one more month that year(roughly 384 days a year).
+Basically, this tries to define the month by moon's phase and define year by solar tropical concept. The reason is that in pure solar calendar, moon phase would be getting offset. The rules are very simple, it also uses the leap year. For a non-leap year, it follows exactly the rule of pure lunar calendar(roughly 354 days per year). For a leap year, one extra month is added(roughly 384 days a year).
 - Chinese Calendar: cut a tropical year(365.2422 days) to 24 parts(24節氣), the even ones(2, 4, 6, 8...) called "中氣". Because average solar month is 30.44 days and synodic month is 29.53 days. Solar month is roughly longer by 0.9 days. So for example, if 中氣 is the first day of this month, it would be like second or third day next month and so on. When you encounter a month that no 中氣, you add this month as leap month!(so you would have 13 months this year). Under this rule, 節氣 are not match to moon phase. It slowly offset and then turn back(about 19 years a cycle, and so naturally 7 leaps in one cycle average).  
 - Greek Calendar:
 - Hebrew Calendar:
