@@ -227,7 +227,7 @@ Before Newton, most astronomical activity is observing apparent motion
 We talk about this before, including solar day, year, earth revolution, earth spin
 
 ### Apparent Diurnal Motion(周日運動) for stars
-Apparent diurnal motion of a star is the apparent change in the star’s position on the celestial sphere over one day. Of course we konw that it is caused primarily by Earth’s rotation(spin) about its axis. Roughly spend 23:56. (sidereal day)  
+Apparent diurnal motion of a star is the apparent change in the star’s position on the celestial sphere over one day. Of course we konw that it is caused primarily by Earth’s rotation(spin) about its axis. Roughly spend 23:56. (sidereal day) For example, every celestial objects rise from east and fall to west.
 
 ### Apparent Annual Motion(周年運動) for stars
 Because sidereal day is about 23:56, so the same constellation came out from the sky is 4 minutes earlier everyday. Notice, the word "earlier" here is not precise, stars and constellations are 23:56 a cycle in celestial sphere. But because earth revolution to sun, the on/off time range of the sky light(sun comes/leave) is about 24:00 which is solar day. Sideal day is shorter than solar day. 
