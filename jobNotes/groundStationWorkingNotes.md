@@ -122,3 +122,4 @@ NO.	Sat./Orbit.	Begin time ~ End time	信號接收狀況	QL	VCDU	ICR(csrsr)	ICR(
  - 140.115.109.130(HDR2): cortex/cortex, cortexadmin/cortexadmin
  - 140.115.109.151(HDR3): cortex/cortex, cortexadmin/cortexadmin
  - 140.115.109.163(HDR1): cortex/cortex, cortexadmin/cortexadmin
+ - 140.115.109.153: srsl/srsl317
