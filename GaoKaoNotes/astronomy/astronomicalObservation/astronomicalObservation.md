@@ -468,9 +468,33 @@ With all those idea, we can explain **Saros Cycle** which we just mentioned abou
 
 ## Brightness
 
-### Apparent magnitude
-### Absolute magnitude
+### Apparent magnitude(視星等)
+- Ancient Era(Naked-Eye Ranking):
+Introduced by Hipparchus as subjective visual scale. The brightest stars visible to the naked eye were classified as 1st magnitude, and the faintest ones as 6th magnitude, with no mathematical formula behind it.
+- Modern/Classical Era(Pogson's Ratio & Vega Standard):
+Formalized in 1856 by Norman Pogson, magnitude became a logarithmic ratio based on radiant flux per unit area(irradiance). A difference of 5 magnitudes was strictly defined as a 100-fold difference iin flux(meaning a star with 1/100 the flux of a 1st-magnitude star is 6th magnitude). Vega are established as the 0-magnitude reference star against which all other stars were measured.
+- Contemporary Era(AM Magnitude System):
+Because Vega's brightness varies slightly across different wavelengths, modern astronomy replaced Vega with a fixed, physical spectral flux density standard(measured in Janskys or Wm^-2Hz^-2) to define 0 magnitude. This eliminates reliance on any single star while remaining closely aligned with the classical visual scale.
 
+Because Earth’s atmosphere and astronomical detectors can only capture specific segments of the electromagnetic spectrum—missing energy emitted in unobservable wavelengths—measuring a star's total integrated brightness directly is impractical and often misleading, as stars with different temperatures peak at different wavelengths. Consequently, astronomers divide the spectrum into isolated wavelength bands (using standardized filters such as B or V) and measure apparent magnitude separately within each band. To ensure a fair, uniform baseline across all these segments, the modern AB magnitude system defines 0 magnitude using the exact same physical spectral flux density—3631 Jy ($3.631 \times 10^{-23}\text{ W}\cdot\text{m}^{-2}\cdot\text{Hz}^{-1}$)—for every single band. Because the zero-point starting line is identical across all wavelengths, equal magnitudes in two different bands directly indicate equal physical energy densities in those respective frequencies. For example, if a star measures 2.0 mag in both the blue (B) and red (R) bands, its true physical energy density is identical at both wavelengths; conversely, a hot blue star might measure 1.0 mag in ultraviolet (U) but 4.0 mag in visible light (V), instantly showing that most of its energy is concentrated in shorter wavelengths.
+
+### Absolute magnitude(絕對星等)
+Absolute magnitude (M) follows the exact same band-specific definitions and zero-point standards (such as the 3631 Jy AB baseline) as apparent magnitude (m), but adds a fixed distance condition to remove inverse-square dimming: it is the apparent magnitude a star would have if placed at a standard distance of 10 parsecs (≈ 32.6 light-years) from Earth. Because all stars are compared at this identical distance within the same wavelength band, absolute magnitude measures true intrinsic radiative output (monochromatic luminosity) rather than apparent brightness from afar. For example, a distant supergiant and a nearby dwarf star might share the same apparent magnitude m, yet the supergiant has a much smaller (brighter) absolute magnitude M, immediately revealing that it emits vastly more light intrinsically.
+
+## Distance
+### Triangulation(三角測距)
+Suppose A and B are two observation points with a known baseline distance AB, and T is the target object. By measuring the angles BAT and ABT, we can determine the remaining angle ATB. Then, using the Law of Trigonometry, we can calculate the distances AT and BT. 
+
+### Parallax(視差)
+The parallax method is essentially an application of triangulation, in which the apparent shift in the target's position, viewed from different observation points, provides the angular measurements needed to determine its distance.
+
+For moon distance observation. The two observation points A and B are located at opposite sides of the Earth, with the Earth's diameter serving as the baseline (AB). The Moon is the target object (T). Since the baseline distance AB is known, we can measure the angles BAT and ABT from the two observation points. Using triangulation, we can calculate the distances AT and BT, thereby determining the Moon's distance.
+
+Parallax measurement requires a consistent angular reference between two different observation points. Otherwise, we cannot reliably distinguish the apparent displacement caused by the observer's movement from differences in the measurement reference.
+
+Distant background stars provide a convenient, naturally available calibration reference. Since their distances are nearly infinite compared to the target object's distance, their apparent positions remain almost unchanged between observations. By measuring the target object's angular position relative to these background stars at both observation points, we can determine its apparent displacement.
+
+### Cepheid(造父變星)
 
 # Telescopes & Instruments
 
