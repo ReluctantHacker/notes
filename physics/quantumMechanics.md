@@ -1,5 +1,13 @@
-# Intuition
-The wave function is the most important concept in quantum mechanics. The story begins with the dual nature of light — specifically, the photon. Experiments revealed that light exhibits both particle-like properties (e.g., the photoelectric effect) and wave-like properties (e.g., interference and diffraction). The wave nature of light had been known for many years, but the particle nature — widely accepted since Isaac Newton — was largely abandoned during the 19th century.
+# Particle and Wave
+Can a particle be seen as a wave?
+
+In classical physics we usually treat a particle as a point, but nothing in the definition of a wave forbids describing it as a moving disturbance of mass density. A wave is a propagating change from equilibrium, and a mass distribution that moves through space and evolves fits that description. Mathematically, such a particle is a wave. Its mass is genuinely spread over space, and its evolution is governed by whatever law the density obeys.
+
+Ordinary matter, however, interacts with itself. When two such distributions overlap and exert forces on each other, the result is the familiar particle behavior: collisions, scattering, and trajectories. When they do not interact, they pass through one another and superpose, and the wave phenomena appear. Both descriptions are mathematically consistent. The obstacle is that no one has observed the superposition of ordinary massive matter, because all known massive matter interacts. A hypothetical massive particle that did not interact with ordinary matter(which is actually dark matter), would be a wave in every sense and would show no particle-like behavior toward us. The classical picture is therefore two descriptions for two regimes, and the idea has little work to do.
+
+In hindsight, quantum mechanics revives exactly this insight: the particle is a spread-out distribution, and that distribution is what evolves and interferes. What classical physics cannot account for is what happens when the distribution is observed. Classically, a spread-out mass is a real distribution, and looking at it reveals its shape without changing it. In quantum mechanics, the act of observation itself alters the distribution. The evolution between observations is smooth and wave-like, but an observation does not simply reveal the distribution; it changes it.
+
+The story begins with the dual nature of light — specifically, the photon. Experiments revealed that light exhibits both particle-like properties (e.g., the photoelectric effect) and wave-like properties (e.g., interference and diffraction). The wave nature of light had been known for many years, but the particle nature — widely accepted since Isaac Newton — was largely abandoned during the 19th century.
 Eventually, two key relationships emerged that connect the particle and wave aspects of light:
 ```math 
 E=hf
