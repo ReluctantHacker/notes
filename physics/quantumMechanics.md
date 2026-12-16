@@ -8,6 +8,31 @@ E=h\nu
 P=\dfrac{h}{\lambda}
 ```
 
+> [!NOTE] 
+> The first relationship is from Plank's quantum theory. The second one is very roughly from classical mechanics
+> ``` math
+> \dfrac{dP}{dt} = \dfrac{dE}{ds} = F
+> ```
+> ``` math
+> \dfrac{ds}{dt} dP = dE
+> ```
+> then
+> ``` math
+> v dP = dE
+> ```
+> 
+> For any wave, because v is only dependent on medium, so when you do the integral, you'll get 
+``` math
+vP=E
+```
+And from the first quantum relationship
+```
+vP=E=h\nu=h\dfrac{v}{\lambda}
+```
+so 
+```
+P = h\lambda
+```
 ## Plank
 The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=h\nu$ , which perfectly matched experimental results.
 
