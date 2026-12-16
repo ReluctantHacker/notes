@@ -21,7 +21,7 @@ P=\dfrac{h}{\lambda}
 > v dP = dE
 > ```
 > 
-> For any wave, because v is only dependent on medium, so when you do the integral, you'll get 
+> For any wave, because v is only dependent on medium, so when you do the integral, you'll get(a wave can have energy which is amplitude flutuation perpendicular to the direction of wave. the reason it also has momentum is because there is interaction-force with wave and normal mass)
 > ``` math
 > vP=E
 > ```
