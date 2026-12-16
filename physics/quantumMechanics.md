@@ -31,7 +31,7 @@ P=\dfrac{h}{\lambda}
 > ```
 > so 
 > ``` math
-> P = h\lambda
+> P = \dfrac{h}{\lambda}
 > ```
 ## Plank
 The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=h\nu$ , which perfectly matched experimental results.
