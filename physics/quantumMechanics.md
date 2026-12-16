@@ -22,17 +22,17 @@ P=\dfrac{h}{\lambda}
 > ```
 > 
 > For any wave, because v is only dependent on medium, so when you do the integral, you'll get 
-``` math
-vP=E
-```
-And from the first quantum relationship
-```
-vP=E=h\nu=h\dfrac{v}{\lambda}
-```
-so 
-```
-P = h\lambda
-```
+> ``` math
+> vP=E
+> ```
+> And from the first quantum relationship
+> ``` math
+> vP=E=h\nu=h\dfrac{v}{\lambda}
+> ```
+> so 
+> ``` math
+> P = h\lambda
+> ```
 ## Plank
 The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=h\nu$ , which perfectly matched experimental results.
 
