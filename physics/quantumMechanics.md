@@ -2,7 +2,7 @@
 The wave function is the most important concept in quantum mechanics. The story begins with the dual nature of light — specifically, the photon. Experiments revealed that light exhibits both particle-like properties (e.g., the photoelectric effect) and wave-like properties (e.g., interference and diffraction). The wave nature of light had been known for many years, but the particle nature — widely accepted since Isaac Newton — was largely abandoned during the 19th century.
 Eventually, two key relationships emerged that connect the particle and wave aspects of light:
 ```math 
-E=h\nu
+E=hf
 ```
 ```math
 P=\dfrac{h}{\lambda}
@@ -27,14 +27,14 @@ P=\dfrac{h}{\lambda}
 > ```
 > And from the first quantum relationship
 > ``` math
-> vP=E=h\nu=h\dfrac{v}{\lambda}
+> vP=E=hf=h\dfrac{v}{\lambda}
 > ```
 > so 
 > ``` math
 > P = \dfrac{h}{\lambda}
 > ```
 ## Plank
-The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=h\nu$ , which perfectly matched experimental results.
+The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=hf$ , which perfectly matched experimental results.
 
 ## Einstein
 Later, Einstein applied Planck’s formula to the photoelectric effect and found that it also matched experimental observations. This reinforced the idea that light behaves as particles — photons — under certain conditions.
@@ -92,7 +92,7 @@ This represents energy per time per area
 
 We also know the energy of a single photon is:
 ```math
-E=h\nu
+E=hf
 ```
 So $E^2$ is proportional to the **number of photons per time per area**. 
 
@@ -129,7 +129,7 @@ Now we have the meaning of the wave function, we are going to find the equation 
 
 According to matter-wave relationships:
 ```math
-E=h\nu
+E=hf
 ```
 ```math
 P=\dfrac{h}{\lambda}
@@ -137,10 +137,10 @@ P=\dfrac{h}{\lambda}
 
 we know three things below:
 ```math
-c=\nu \lambda
+c=f \lambda
 ```
 ```math
-\omega=2\pi\nu
+\omega=2\pi f
 ```
 ```math
 k=\dfrac{2\pi}{\lambda}
