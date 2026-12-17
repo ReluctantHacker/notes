@@ -686,6 +686,44 @@ With generalized coordiates and total generalization
 > [!NOTE]
 > Shrodinger's quantum mechanics structurely use Hamiltonian point of view, Feymann's quantum field theory structurely use Lagrangian point of views.
 
+## Hamilton-Jacobi(this is very important, actually you can already peek the form of this above)
+We have already known that 
+``` math
+\dfrac{dP}{dt} = \dfrac{dE}{ds} = F
+```
+if P=P(x, t) and E=E(x, t), which it should be, then it should be rewritten as:
+``` math
+\dfrac{\partial P}{\partial t} = \dfrac{\partial E}{\partial t} = F
+```
+then there exists S=S(x, t) such that 
+``` math
+dS = \dfrac{\partial S}{\partial x}dx+\dfrac{\partial S}{\partial t}dt = P dx + E dt
+```
+as
+``` math
+\frac{\partial S}{\partial x} = P, \qquad \frac{\partial S}{\partial t} = E
+```
+Since the rule of partial derivatives:
+``` math
+\frac{\partial}{\partial x}\left(\frac{\partial S}{\partial t}\right) = \frac{\partial}{\partial t}\left(\frac{\partial S}{\partial x}\right)
+```
+
+S is actually the ACTION!
+
+Mostly, we use the convention:
+``` math
+\dfrac{\partial P}{\partial t} = -\dfrac{\partial E}{\partial t} = F
+```
+so
+``` math
+dS = \dfrac{\partial S}{\partial x}dx-\dfrac{\partial S}{\partial t}dt = P dx - E dt
+```
+as
+``` math
+\frac{\partial S}{\partial x} = P, \qquad \frac{\partial S}{\partial t} = -E
+```
+This is beautiful when you want to describe space and time are equally important(so as P and E are equally important). And also used by quantum field theory by Feymann and Swinger.
+
 # Phase Space
 
 
