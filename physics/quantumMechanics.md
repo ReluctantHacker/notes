@@ -60,6 +60,16 @@ So we get the quantization of momentum
 P=\dfrac{h}{\lambda}
 ```
 
+Moreover, from classical action theory, we know
+``` math
+E = -\frac{\partial S}{\partial t}, \qquad P = \frac{\partial S}{\partial x}
+```
+and since E=hf, with $$f=\dfrac{\delta n}{\delta t}$$
+so
+
+``` math
+-\Delta S = \int\; E\,dt = \int\; hf\,dt = h\int\; \frac{\Delta n}{\Delta t}\,dt = nh.
+```
 # Bohr's theory
 After that, Plank's constant got used again by Bohr construct his elegant model of the hydrogen atom by using the concept of quantized orbits.
 
