@@ -7,51 +7,60 @@ Ordinary matter, however, interacts with itself. When two such distributions ove
 
 However, A wave in a fixed medium keeps its speed, even after it exchanges energy and momentum with something else. A particle does not: in a collision its velocity changes. The reason is a constraint. If we describe a particle as a mass disturbance, its mass distribution must additionally stay a single, indivisible whole(This is also the origin of inertia in classical mechanics!), and it is this constraint that lets the velocity change after the collision, because the whole body takes on a new momentum. Remove the constraint, and the mass distribution may be redistributed, divided, or change in total, and the disturbance then behaves like any other wave in a fixed medium, keeping its speed after the collision. Longitudinal waves(or Compressional waves, ex: Sound waves) are the clearest example: the mass density rises and falls from place to place, with no requirement that any portion of the mass keep its identity, and the speed stays fixed.
 
+At its core, treating a particle as a wave—or a wave as a particle—isn't actually a quantum breakthrough. Even in classical physics, a localized wave packet behaves just like a particle carrying momentum and energy, requiring no quantum concepts at all. Therefore, the famous **wave-particle duality** is often a misleading textbook cliché for beginners to memorize.
 
-In hindsight, quantum mechanics revives exactly this insight: the particle is a spread-out distribution, and that distribution is what evolves and interferes. What classical physics cannot account for is what happens when the distribution is observed. Classically, a spread-out mass is a real distribution, and looking at it reveals its shape without changing it. In quantum mechanics, the act of observation itself alters the distribution. The evolution between observations is smooth and wave-like, but an observation does not simply reveal the distribution; it changes it.
+What quantum mechanics truly discovered isn't duality, but **quantization**—the fundamental limit that physical quantities (like action and energy) cannot be divided infinitely (which classical physics cannot explain it at all). People routinely conflate "quantization" with "particle nature," yet they are fundamentally different: a classical wave packet already mimics a particle, vice versa, whereas quantization enforces a strict "all-or-nothing" rule at a minimum threshold dictated by Planck's constant h.
 
-The story begins with the dual nature of light — specifically, the photon. Experiments revealed that light exhibits both particle-like properties (e.g., the photoelectric effect) and wave-like properties (e.g., interference and diffraction). The wave nature of light had been known for many years, but the particle nature — widely accepted since Isaac Newton — was largely abandoned during the 19th century.
+This restriction **indivisibility** is the true origin behind every bizarre phenomenon in quantum mechanics:
 
-Eventually, two key relationships emerged that connect the particle and wave aspects of light:
+- Probability Waves (Born Rule): A wave spreads continuously across space, yet its energy $(E=hf)$ is indivisible and must be delivered whole to a single point. Since nature cannot split one quantum among multiple locations, the wave's amplitude squared must act as a probability distribution to decide where that single, whole packet gets absorbed.
+
+- Wave Function Collapse: Once that indivisible packet is 100% absorbed at one detector, energy conservation demands that the probability of finding it anywhere else drops instantaneously to zero.
+
+- Uncertainty Principle: Measuring a particle's position precisely requires short-wavelength (high-frequency) light. Because energy cannot be dimmed below a single quantum $(hf)$, even the gentlest possible measurement delivers a massive, indivisible kick to the particle's momentum.
+
+- "All-or-Nothing" Interactions: Because there is no "small change" in quantum energy transactions, interactions are strictly binary. In the photoelectric effect or atomic transitions (like why glass is transparent to visible light), a quantum is either absorbed 100% in a single event or completely ignored—never partially absorbed.
+
+Ultimately, if Planck's constant were zero $(h \to 0)$, energy would be infinitely divisible, and probability waves, collapse, and uncertainty would all vanish back into classical physics.
+
+In hindsight, quantum mechanics revives the classical insight: the particle is a spread-out distribution, and it is that distribution which evolves, spreads, and interferes. What classical physics could not account for was the quantization itself, and the new mathematical structure quantization demands.
+
+The story begins with light, and with the **black-body radiation** problem, whose details I will not go into here. Planck(1900) took
 ```math 
 E=hf
 ```
+as a hypothesis, and found that it matched experiment. This was the famous quantization of light energy. A few years later, Einstein(1905) used the same idea to explain the photoelectric effect.
+
+In classical theory, we have 
+``` math
+\dfrac{dP}{dt} = \dfrac{dE}{ds} = F
+```
+``` math
+\dfrac{ds}{dt} dP = dE
+```
+then
+``` math
+v dP = dE
+```
+
+For any wave, $v$ depends only on the medium(if it's constant). The integral can therefore be carried out directly, giving
+``` math
+vP=E
+```
+This is the famous energy-momentum relation for a wave. Maxwell proved the same relation for electromagnetic waves, by showing that the radiation pressure on a surface equals the energy density of the wave.
+
+A wave can carry energy in the form of an amplitude fluctuation perpendicular to its direction of propagation. As explained earlier, it also carries momentum along the direction of propagation, because the wave exerts an interaction force on ordinary mass.
+
+And once energy is quantized, momentum quantization follows necessarily
+``` math
+vP=E=hf=h\dfrac{v}{\lambda}
+```
+So we get the quantization of momentum
 ```math
 P=\dfrac{h}{\lambda}
 ```
 
-> [!NOTE] 
-> The first relationship is from Plank's quantum theory. The second one is very roughly from classical mechanics
-> ``` math
-> \dfrac{dP}{dt} = \dfrac{dE}{ds} = F
-> ```
-> ``` math
-> \dfrac{ds}{dt} dP = dE
-> ```
-> then
-> ``` math
-> v dP = dE
-> ```
-> 
-> For any wave, because v is only dependent on medium, so when you do the integral, you'll get(a wave can have energy which is amplitude flutuation perpendicular to the direction of wave. the reason which I've already explained earlier, it also has momentum is because there is interaction-force with wave and normal mass)
-> ``` math
-> vP=E
-> ```
-> This is the famous momentum and energy relationship for wave. Maxwell proved this relationship by using energy density for EM wave, too. And from the first quantum relationship
-> ``` math
-> vP=E=hf=h\dfrac{v}{\lambda}
-> ```
-> so 
-> ``` math
-> P = \dfrac{h}{\lambda}
-> ```
-## Plank
-The first quantum idea came from Planck’s solution to the blackbody radiation problem. He proposed that energy is quantized, leading to the formula $E=hf$ , which perfectly matched experimental results.
-
-## Einstein
-Later, Einstein applied Planck’s formula to the photoelectric effect and found that it also matched experimental observations. This reinforced the idea that light behaves as particles — photons — under certain conditions.
-
-## Bohr
+# Bohr's theory
 After that, Plank's constant got used again by Bohr construct his elegant model of the hydrogen atom by using the concept of quantized orbits.
 
 People began to realize that phenomena previously thought to be continuous were actually quantized.
