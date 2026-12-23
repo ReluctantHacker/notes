@@ -11,6 +11,10 @@ At its core, treating a particle as a wave—or a wave as a particle—isn't act
 
 What quantum mechanics truly discovered isn't duality, but **quantization**—the fundamental limit that physical quantities (like action and energy) cannot be divided infinitely (which classical physics cannot explain it at all). People routinely conflate "quantization" with "particle nature," yet they are fundamentally different: a classical wave packet already mimics a particle, vice versa, whereas quantization enforces a strict "all-or-nothing" rule at a minimum threshold dictated by Planck's constant h.
 
+> [!NOTE]
+> - Quantization is a structure of states and values: Its essence is discreteness, meaning that certain physical quantities of a system (such as energy, angular momentum, or electric charge) cannot take arbitrary continuous values, but must exist in discrete integer multiples. Like standing waves on a guitar string that can only produce specific harmonic frequencies, this is purely the result of mathematics and wave boundary conditions—having nothing to do with the existence of "grainy, individual objects."
+> - Particle nature is a spatial localization: Rooted in the classical physics intuition of "material substance," it refers to an individual entity that occupies a tiny volume in space, possessing well-defined boundaries and a distinct trajectory.
+
 This restriction **indivisibility** is the true origin behind every bizarre phenomenon in quantum mechanics:
 
 - Probability Waves (Born Rule): A wave spreads continuously across space, yet its energy $(E=hf)$ is indivisible and must be delivered whole to a single point. Since nature cannot split one quantum among multiple locations, the wave's amplitude squared must act as a probability distribution to decide where that single, whole packet gets absorbed.
