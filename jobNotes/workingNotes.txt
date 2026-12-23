@@ -49,3 +49,6 @@ batch程式:預計寫在114.115.109.151(帳號密碼都是cortex)
 1. 在130底下T:\DiskController_1_01\CV_XX, 找到FS5的TMI合併成VCDU, 測試
 2. 我打算從14底下去抓resource.txt, 140.115.109.14的user/password: srsl/srsl123
 3. 目前遇到orbit number算不準的問題, 由於我們用檔名的時間去算orbit number, 與實際用AOS去算, 少了大概1分鐘, 理論計算上要加1分鐘才能補回差距, 另外後來發現也可以從\\140.115.109.14\1A\_Receiving File的PCM xml檔案的orbit number
+
+2026/12/23
+1. 衛星地球儀, 原本滑鼠移動到衛星點的時候出現衛星介紹, 希望移動到衛星標籤的時候也出現, 這樣增加滑鼠接觸的空間比較容易讓資訊顯示出來, 不然衛星點太小不好點
