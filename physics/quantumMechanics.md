@@ -1,4 +1,4 @@
-# Particle and Wave
+# Quantization of light
 Can a particle be seen as a wave?
 
 In classical physics we usually treat a particle as a point, but nothing in the definition of a wave forbids describing it as a moving disturbance of mass density. A wave is a propagating change from equilibrium, and a mass distribution that moves through space and evolves fits that description. Mathematically, such a particle is a wave. Its mass is genuinely spread over space, and its evolution is governed by whatever law the density obeys.
@@ -29,7 +29,7 @@ Ultimately, if Planck's constant were zero $(h \to 0)$, energy would be infinite
 
 In hindsight, quantum mechanics revives the classical insight: the particle is a spread-out distribution, and it is that distribution which evolves, spreads, and interferes. What classical physics could not account for was the quantization itself, and the new mathematical structure quantization demands.
 
-The story begins with light, and with the **black-body radiation** problem, whose details I will not go into here. Planck(1900) took
+The story begins with light, and with the [black-body radiation](http://hyperphysics.phy-astr.gsu.edu/hbase/mod6.html#c1) problem, whose details I will not go into here. Planck(1900) took
 ```math 
 E=hf
 ```
@@ -75,8 +75,10 @@ and since E=hf, with $$f=\dfrac{\delta n}{\delta t}$$ so more fundamentally, we 
 ``` math
 -\Delta S = \int\; E\,dt = \int\; hf\,dt = h\int\; \frac{\Delta n}{\Delta t}\,dt = nh.
 ```
-# Bohr's theory
-After that, Plank's constant got used again by Bohr construct his elegant model of the hydrogen atom by using the concept of quantized orbits.
+# Bohr's theory for hydrogen atom
+While Planck and Einstein confined quantization to electromagnetic radiation (light), Niels Bohr(1913)’s pivotal contribution was making the radical ontological leap of extending quantization to matter itself—shattering the classical divide between quantum light and Newtonian matter, and revealing that the very stability of physical substance is governed by discrete quantum rules.
+
+After Planck and Einstein, Planck's constant got used again by Bohr construct his elegant model of the hydrogen atom by using the concept of quantized orbits.
 
 People began to realize that phenomena previously thought to be continuous were actually quantized.
 
