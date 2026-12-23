@@ -64,12 +64,13 @@ So we get the quantization of momentum
 P=\dfrac{h}{\lambda}
 ```
 
-Moreover, from classical action theory, we know
+This is because energy is the rate of change of action with respect to time, whereas momentum is the rate of change of action with respect to space
+
+From classical action theory(Hailton-Jacobi), we know
 ``` math
 E = -\frac{\partial S}{\partial t}, \qquad P = \frac{\partial S}{\partial x}
 ```
-and since E=hf, with $$f=\dfrac{\delta n}{\delta t}$$
-so
+and since E=hf, with $$f=\dfrac{\delta n}{\delta t}$$ so more fundamentally, we can get action quantization.
 
 ``` math
 -\Delta S = \int\; E\,dt = \int\; hf\,dt = h\int\; \frac{\Delta n}{\Delta t}\,dt = nh.
